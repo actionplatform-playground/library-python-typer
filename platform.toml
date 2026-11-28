@@ -1,0 +1,25 @@
+[project]
+name = "library-python-typer"
+type = "library"
+stack = "python"
+template = "typer"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/library-python-typer"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[[deploy.targets]]
+name = "pypi"
+kind = "pypi"
+run_by = "github_actions"
+workflow = "publish.yml"
+package = "library-python-typer"
+
+[gitflow.protection]
+enforce = true

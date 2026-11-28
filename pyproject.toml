@@ -1,0 +1,49 @@
+[project]
+name = "library-python-typer"
+version = "0.0.0"
+authors = []
+description = ""
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["typer>=0.12"]
+
+[project.scripts]
+library-python-typer = "library_python_typer.cli:app"
+
+[project.urls]
+Repository = "https://github.com/actionplatform-playground/library-python-typer"
+Issues = "https://github.com/actionplatform-playground/library-python-typer/issues"
+
+[tool.poetry]
+name = "library-python-typer"
+version = "0.0.0"
+description = ""
+authors = []
+readme = "README.md"
+package-mode = true
+packages = [{ include = "library_python_typer" }]
+
+[tool.poetry.dependencies]
+python = ">=3.12"
+typer = ">=0.12"
+
+[tool.poetry.scripts]
+library-python-typer = "library_python_typer.cli:app"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+
+[tool.poetry.group.code-quality.dependencies]
+ruff = "^0.16.0"
+mypy = "^1.13.0"
+
+[tool.ruff]
+extend = ".code_quality/ruff.toml"
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
