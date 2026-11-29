@@ -34,7 +34,7 @@ library-python-typer = "library_python_typer.cli:app"
 pytest = "^9.0.3"
 
 [tool.poetry.group.code-quality.dependencies]
-ruff = "^0.16.0"
+ruff = ">=0.16,<0.18"
 mypy = "^1.13.0"
 
 [tool.ruff]
